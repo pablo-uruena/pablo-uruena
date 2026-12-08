@@ -8,11 +8,10 @@ event design beyond GA4) and where analytics meets AI: agentic workflows,
 Claude skills and MCP servers that take the grunt work out of tracking QA and audits.
 
 ### What you'll find here
-- 🔍 **Tracking QA & audits**: tools to catch broken tags before your stakeholders do
+- 🔍 **Tracking QA & audits**: [tracking-qa-bot](https://github.com/pablo-uruena/tracking-qa-bot), synthetic e-commerce traffic to catch broken tags before your stakeholders do
 - 🧱 **GTM & sGTM**: templates, container utilities, dataLayer specs
 - 📊 **Product analytics**: experiments and learnings with Amplitude
 - 🤖 **Agentic analytics**: Claude skills and MCP integrations for measurement teams
 
 ### Elsewhere
 - ✍️ Blog (ES): [analyticsmaniac.com](https://analyticsmaniac.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/pablo-uruena)
