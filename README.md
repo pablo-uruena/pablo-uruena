@@ -16,3 +16,4 @@ Claude skills and MCP servers that take the grunt work out of tracking QA and au
 
 ### Elsewhere
 - ✍️ Blog (ES): [analyticsmaniac.com](https://analyticsmaniac.com)
+- 💼 LinkedIn: [in/pablo-uruena](https://www.linkedin.com/in/pablo-uruena)
